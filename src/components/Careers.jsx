@@ -66,7 +66,7 @@ const Careers = () => {
         </p>
       </div>
 
-      {/* <div className="text-center Mycontainer pt-10 sm:pt-12 md:pt-16 lg:pt-25">
+      <div className="text-center Mycontainer pt-10 sm:pt-12 md:pt-16 lg:pt-25 pb-16">
         <h2 className="reveal delay-8 font-garnett-medium font-bold text-[18px] md:text-[39px] mb-5 tracking-tighter leading-[43px]">
           Current Vacancies
         </h2>
@@ -83,21 +83,21 @@ const Careers = () => {
             href="mailto:careers@norpak.pk"
             className="text-blue-500 hover:underline"
           >
-
             careers@norpak.pk
           </a>
         </p>
-        <p className="reveal delay-12font-roboto text-[#636363] text-[14px] md:text-[16px] tracking-[-0.5px] leading-[24px] mb-5 text-center">
+        <p className="reveal delay-12 font-roboto text-[#636363] text-[14px] md:text-[16px] tracking-[-0.5px] leading-[24px] mb-5 text-center">
           Note that applications without a supporting letter of motivation may
           not be considered. Only shortlisted candidates will be contacted.
         </p>
 
-        <p
+        <button
+          type="button"
           onClick={() => setPdfOpen(true)}
           className="reveal delay-13 font-roboto font-bold text-[14px] md:text-[16px] tracking-[-0.5px] leading-[24px] text-[#AE0000] text-center mb-5 cursor-pointer hover:underline"
         >
-          Senior Officer Warehouse
-        </p>
+          MANAGER / DEPUTY MANAGER SALES &amp; MARKETING
+        </button>
 
         <div className="reveal delay-16 flex justify-center mt-6 sm:mt-8 md:mt-10 lg:mt-5">
           <Link href="mailto:careers@norpak.pk">
@@ -117,19 +117,21 @@ const Careers = () => {
             onClick={(e) => e.stopPropagation()}
           >
             <button
+              type="button"
               onClick={() => setPdfOpen(false)}
               className="absolute top-2 right-3 text-black text-2xl font-bold z-10 hover:text-red-600"
+              aria-label="Close job description"
             >
               ✕
             </button>
             <iframe
-              src="/Web-Images/career/senior-officer-warehouse.pdf"
+              src="/Web-Images/career/M-DM-Sales-Marketing-Norp-JD-02-12-26.pdf"
               className="w-full h-full rounded"
-              title="Senior Officer Warehouse"
+              title="Manager / Deputy Manager Sales and Marketing"
             />
           </div>
         </div>
-      )} */}
+      )}
     </section>
   );
 };
