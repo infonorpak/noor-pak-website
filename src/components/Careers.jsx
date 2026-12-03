@@ -20,7 +20,7 @@ const Careers = () => {
     <section className="bg-[#EBEBEB]">
       <div className="w-full h-[300px] sm:h-[400px] md:h-screen lg:h-screen relative">
         <Image
-          src="/Web-Images/career/career.png"
+          src="/Web-Images/career/careers.jpeg"
           alt="Artisan weaving textiles"
           fill
           className="object-cover object-center"
